@@ -1,0 +1,41 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-04-06T09:26:48.575Z",
+  "activeFeatures": [
+    "zustand-counter"
+  ],
+  "primaryFeature": "zustand-counter",
+  "features": {
+    "zustand-counter": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-06T09:26:48.575Z",
+        "lastUpdated": "2026-04-06T09:26:48.575Z"
+      },
+      "lastFile": "/Users/skythoth/Documents/reactStudy/zustand-counter/src/components/CountBox.jsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-06T09:25:49.104Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-06T09:26:48.575Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-04-06T09:26:48.575Z",
+      "feature": "zustand-counter",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
